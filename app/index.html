@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Télécharger RefTrack</title>
+<meta name="description" content="RefTrack, le suivi des matchs et des frais d'arbitre. Pour Android et iPhone.">
+<meta property="og:title" content="Télécharger RefTrack">
+<meta property="og:description" content="Le suivi des matchs et des frais d'arbitre. Pour Android et iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://solutioncodexa.github.io/reftrack-privacy/app/">
+<meta property="og:image" content="https://solutioncodexa.github.io/reftrack-privacy/app/logo.png">
+<link rel="icon" href="logo.png">
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var url = /Android/i.test(ua) ? 'https://play.google.com/store/apps/details?id=com.reftrack.app'
+    : ios ? 'https://apps.apple.com/app/id6838639966' : null;
+  if (url) location.replace(url);
+})();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0b1736; color: #fff; font: 18px/1.5 system-ui, sans-serif; }
+  main { width: min(88vw, 340px); padding: 32px 0; text-align: center; }
+  img { width: 128px; height: 128px; border-radius: 28px; }
+  h1 { margin: 16px 0 4px; font-size: 32px; }
+  p { margin: 0 0 28px; color: #cbd5ea; }
+  a { display: block; margin: 12px 0; padding: 15px; border-radius: 12px; background: #fff; color: #0b1736; font-weight: 600; text-decoration: none; }
+  a:focus-visible { outline: 3px solid #f5c451; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="logo.png" alt="">
+  <h1>RefTrack</h1>
+  <p>Le suivi des matchs et des frais d'arbitre</p>
+  <a href="https://apps.apple.com/app/id6838639966">Télécharger sur l'App Store</a>
+  <a href="https://play.google.com/store/apps/details?id=com.reftrack.app">Télécharger sur Google Play</a>
+</main>
+</body>
+</html>
